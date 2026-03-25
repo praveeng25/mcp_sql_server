@@ -38,7 +38,7 @@ Works perfectly for:
 Your `.env` file:
 ```bash
 LLM_PROVIDER=gemini
-LLM_API_KEY=AIzaSyCvzp15iJA_D9zX04uugmZVlaNeRnQecH0
+LLM_API_KEY=your api key
 LLM_MODEL=gemini-2.5-flash
 ```
 
